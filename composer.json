@@ -1,0 +1,15 @@
+{
+    "name": "ycode/kari",
+    "autoload": {
+        "psr-4": {
+            "Ycode\\Kari\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "mdebbarh72",
+            "email": "mdebbarh04@gmail.com"
+        }
+    ],
+    "require": {}
+}
